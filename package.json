@@ -1,0 +1,12 @@
+{
+  "name": "awana-ai-gatekeeper",
+  "version": "1.0.0",
+  "description": "Awana AI Gatekeeper",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
